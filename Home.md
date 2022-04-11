@@ -59,6 +59,7 @@ Open Windows Power Shell, Type the following command:
 - avrdude.exe -patmega328p -Pcom3 -carduino -D -U flash:w:Servo.hex:i
 
 (Note here that com3 was the port that connected to my Arduino and please find the right com port of your Arduino.)
+
 2. For Servo.ino file:
 
 Download Servo_Arduino file, and open it on Arduino IDE. 
